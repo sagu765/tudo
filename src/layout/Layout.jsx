@@ -1,12 +1,13 @@
+import { Link, Outlet } from 'react-router';
 function Layout() {
   return (
     <>
       <div>
-        <link to={'/'}>Home</link>
-        <link to={'/about'}>About</link>
-        <link to={'/counter'}>Counter</link>
+        <Link to={'/'}>Home</Link>
+        <Link to={'/about'}>About</Link>
+        <Link to={'/counter'}>Counter</Link>
       </div>
-      <outlet />
+      <Outlet />
       <div>
 
       </div>
