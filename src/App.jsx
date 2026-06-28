@@ -62,9 +62,9 @@ function App() {
       <header className="app-header">
         <div className="header-copy">
           <p className="eyebrow">Productivity Studio</p>
-          <h1>Modern To-Do tracker</h1>
+          <h1>Track your healthy way</h1>
           <p className="subtitle">
-            Create, edit, and complete tasks with instant browser persistence and a clean responsive interface.
+            Create yourself,edit yourself,complete your tasks and build yourself.
           </p>
         </div>
         <div className="header-panel">
